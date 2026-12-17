@@ -1,0 +1,14 @@
+{
+  "titulo": "Mais de uma década de tradição",
+  "paragrafos": [
+    "Inaugurado em 2012 na Rua Mourato Coelho, o Suzaku Pinheiros construiu sua história com respeito aos ingredientes frescos, preparo cuidadoso na hora e atendimento próximo.",
+    "Seja para um almoço executivo durante a semana, um rodízio completo ou uma comemoração em grupo, nossa cozinha combina clássicos da culinária japonesa com cortes especiais e pratos quentes reconfortantes."
+  ],
+  "destaques": [
+    "Almoço executivo e rodízio",
+    "Jantar e festival especial",
+    "Eventos e happy hour"
+  ],
+  "imagem": "/images/ambiente-pinheiros.jpg",
+  "imagemAlt": "Balcão de madeira clara e salão acolhedor do Suzaku Pinheiros"
+}

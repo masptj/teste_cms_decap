@@ -1,0 +1,25 @@
+{
+  "titulo": "Uma pausa merecida no seu dia",
+  "subtitulo": "Do rodízio tradicional ao festival especial com frutos do mar e pratos quentes preparados na hora. Consulte todas as opções e valores atualizados diretamente no nosso cardápio digital.",
+  "rodizio": {
+    "titulo": "Rodízio Tradicional",
+    "descricao": "Sushis, sashimis, temakis, hot rolls e pratos quentes servidos à vontade com padrão de frescor constante.",
+    "horarios": [
+      "Segunda a sexta-feira (almoço): 12h00 às 15h00",
+      "Segunda a sexta-feira (jantar): 18h00 às 23h00",
+      "Sábados e domingos: 12h00 às 23h00"
+    ]
+  },
+  "festival": {
+    "titulo": "Festival Especial com Frutos do Mar",
+    "descricao": "Experiência completa no almoço e jantar com camarão, lula, polvo, vieira, ovas, cortes trufados, tartar, sobremesa especial e chá digestivo gelado.",
+    "alacarteTitulo": "Opções À La Carte",
+    "alacarteDescricao": "Teppanyaki, Yakisoba, Sukiyaki para dois, Lamen Suzaku e combinados selecionados para compartilhar."
+  },
+  "cardapioCard": {
+    "titulo": "Cardápio Online Completo",
+    "descricao": "Veja todos os pratos, descrições detalhadas, bebidas e valores atualizados diretamente no nosso menu digital.",
+    "pagamentos": "Aceitamos cartões Visa, Mastercard, Elo e vales-refeição VR, Alelo e Ticket.",
+    "ctaLabel": "Abrir Cardápio Online"
+  }
+}

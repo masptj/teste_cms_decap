@@ -1,0 +1,26 @@
+{
+  "titulo": "Se preferir, peça pelo delivery",
+  "subtitulo": "Receba a experiência do Suzaku Pinheiros em casa através dos nossos parceiros oficiais.",
+  "parceiros": [
+    {
+      "nome": "iFood",
+      "url": "https://www.ifood.com.br/",
+      "ctaLabel": "Pedir agora"
+    },
+    {
+      "nome": "99Food",
+      "url": "https://www.99app.com/",
+      "ctaLabel": "Pedir agora"
+    },
+    {
+      "nome": "Keeta",
+      "url": "https://www.keeta.com/",
+      "ctaLabel": "Pedir agora"
+    },
+    {
+      "nome": "Rappi",
+      "url": "https://www.rappi.com.br/",
+      "ctaLabel": "Pedir agora"
+    }
+  ]
+}

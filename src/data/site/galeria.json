@@ -1,0 +1,22 @@
+{
+  "tituloPrefixo": "No nosso Instagram",
+  "subtitulo": "Acompanhe novidades do cardápio, cortes do dia e momentos no salão.",
+  "ctaLabel": "Seguir @suzaku.pinheiros",
+  "itens": [
+    {
+      "imagem": "/images/rodizio-especial.jpg",
+      "alt": "Festival Especial com frutos do mar, trufados e ovas",
+      "legenda": "Festival Especial com frutos do mar, trufados e ovas."
+    },
+    {
+      "imagem": "/images/pratos-quentes.jpg",
+      "alt": "Pratos quentes: Lamen Suzaku, Teppanyaki, Yakisoba e Sukiyaki",
+      "legenda": "Pratos quentes: Lamen Suzaku, Teppanyaki, Yakisoba e Sukiyaki."
+    },
+    {
+      "imagem": "/images/ambiente-pinheiros.jpg",
+      "alt": "Ambiente acolhedor do restaurante para almoços e jantares",
+      "legenda": "Ambiente acolhedor para almoços, jantares e comemorações."
+    }
+  ]
+}

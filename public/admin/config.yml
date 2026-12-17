@@ -1,0 +1,150 @@
+# Configuração do Decap CMS
+# Para produção na Cloudflare Workers:
+# 1. Crie um OAuth App no GitHub (Settings > Developer settings > OAuth Apps)
+#    - Homepage URL: https://seu-site.workers.dev (ou seu domínio customizado)
+#    - Authorization callback URL: https://seu-site.workers.dev/api/callback
+# 2. Atualize `repo` abaixo com seu usuário/repositório no GitHub.
+# 3. Adicione GITHUB_CLIENT_ID e GITHUB_CLIENT_SECRET via `wrangler secret put`.
+# Para edição local: rode `npm run cms` em um terminal e `npm run dev` em outro.
+
+local_backend: true
+
+backend:
+  name: github
+  repo: seu-usuario/suzaku-pinheiros-cms
+  branch: main
+  auth_endpoint: /api/auth
+
+locale: "pt"
+
+media_folder: "public/images"
+public_folder: "/images"
+
+collections:
+  - name: "site"
+    label: "Conteúdo do Site"
+    delete: false
+    files:
+      - name: "geral"
+        label: "Informações Gerais & Contato"
+        file: "src/data/site/geral.json"
+        fields:
+          - { label: "Nome do Restaurante", name: "nome", widget: "string" }
+          - { label: "Kanji do Selo (Logo)", name: "kanji", widget: "string" }
+          - { label: "Título SEO", name: "seoTitle", widget: "string" }
+          - { label: "Descrição SEO", name: "seoDescription", widget: "text" }
+          - { label: "Link do Cardápio Online", name: "cardapioUrl", widget: "string" }
+          - { label: "Texto do Botão Cardápio (Header)", name: "cardapioHeaderLabel", widget: "string" }
+          - { label: "Telefone Formatado", name: "telefone", widget: "string" }
+          - { label: "WhatsApp (apenas números com DDI, ex: 551134770800)", name: "whatsapp", widget: "string" }
+          - { label: "E-mail", name: "email", widget: "string" }
+          - { label: "Endereço Completo", name: "endereco", widget: "string" }
+          - { label: "Endereço Resumido (Hero)", name: "enderecoCurto", widget: "string" }
+          - { label: "CEP", name: "cep", widget: "string" }
+          - { label: "Estação de Metrô Próxima", name: "metro", widget: "string" }
+          - { label: "Link do Google Maps", name: "mapsUrl", widget: "string" }
+          - { label: "Usuário do Instagram (ex: @suzaku.pinheiros)", name: "instagramHandle", widget: "string" }
+          - { label: "URL do Instagram", name: "instagramUrl", widget: "string" }
+          - { label: "Texto de Copyright (Footer)", name: "copyright", widget: "string" }
+
+      - name: "hero"
+        label: "Seção Hero (Topo)"
+        file: "src/data/site/hero.json"
+        fields:
+          - { label: "Kicker (linha superior)", name: "kicker", widget: "string" }
+          - { label: "Título Principal (H1)", name: "titulo", widget: "string" }
+          - { label: "Texto de Apresentação", name: "descricao", widget: "text" }
+          - { label: "Botão Primário (Cardápio)", name: "ctaPrimario", widget: "string" }
+          - { label: "Botão Secundário (Reservas)", name: "ctaSecundario", widget: "string" }
+          - { label: "Imagem Principal", name: "imagem", widget: "image" }
+          - { label: "Texto Alternativo da Imagem", name: "imagemAlt", widget: "string" }
+
+      - name: "sobre"
+        label: "Seção Sobre"
+        file: "src/data/site/sobre.json"
+        fields:
+          - { label: "Título da Seção", name: "titulo", widget: "string" }
+          - label: "Parágrafos"
+            name: "paragrafos"
+            widget: "list"
+            field: { label: "Parágrafo", name: "texto", widget: "text" }
+          - label: "Destaques (Tags)"
+            name: "destaques"
+            widget: "list"
+            field: { label: "Destaque", name: "item", widget: "string" }
+          - { label: "Foto do Ambiente", name: "imagem", widget: "image" }
+          - { label: "Texto Alternativo da Foto", name: "imagemAlt", widget: "string" }
+
+      - name: "experiencia"
+        label: "Seção Experiência & Horários"
+        file: "src/data/site/experiencia.json"
+        fields:
+          - { label: "Título da Seção", name: "titulo", widget: "string" }
+          - { label: "Subtítulo", name: "subtitulo", widget: "text" }
+          - label: "Card 1 — Rodízio Tradicional"
+            name: "rodizio"
+            widget: "object"
+            fields:
+              - { label: "Título", name: "titulo", widget: "string" }
+              - { label: "Descrição", name: "descricao", widget: "text" }
+              - label: "Horários"
+                name: "horarios"
+                widget: "list"
+                field: { label: "Horário", name: "linha", widget: "string" }
+          - label: "Card 2 — Festival Especial (Destaque)"
+            name: "festival"
+            widget: "object"
+            fields:
+              - { label: "Título", name: "titulo", widget: "string" }
+              - { label: "Descrição", name: "descricao", widget: "text" }
+              - { label: "Subtítulo À La Carte", name: "alacarteTitulo", widget: "string" }
+              - { label: "Descrição À La Carte", name: "alacarteDescricao", widget: "text" }
+          - label: "Card 3 — Cardápio Online"
+            name: "cardapioCard"
+            widget: "object"
+            fields:
+              - { label: "Título", name: "titulo", widget: "string" }
+              - { label: "Descrição", name: "descricao", widget: "text" }
+              - { label: "Formas de Pagamento", name: "pagamentos", widget: "text" }
+              - { label: "Texto do Botão", name: "ctaLabel", widget: "string" }
+
+      - name: "galeria"
+        label: "Seção Instagram / Galeria"
+        file: "src/data/site/galeria.json"
+        fields:
+          - { label: "Título (antes do @)", name: "tituloPrefixo", widget: "string" }
+          - { label: "Subtítulo", name: "subtitulo", widget: "text" }
+          - { label: "Texto do Botão Seguir", name: "ctaLabel", widget: "string" }
+          - label: "Fotos da Galeria"
+            name: "itens"
+            widget: "list"
+            fields:
+              - { label: "Imagem", name: "imagem", widget: "image" }
+              - { label: "Texto Alternativo", name: "alt", widget: "string" }
+              - { label: "Legenda", name: "legenda", widget: "text" }
+
+      - name: "localizacaoReservas"
+        label: "Localização & Formulário de Reservas"
+        file: "src/data/site/localizacao_reservas.json"
+        fields:
+          - { label: "Título Localização", name: "localizacaoTitulo", widget: "string" }
+          - { label: "Texto Localização", name: "localizacaoTexto", widget: "text" }
+          - { label: "Texto Botão Google Maps", name: "mapsLabel", widget: "string" }
+          - { label: "Título Card de Reservas", name: "reservasTitulo", widget: "string" }
+          - { label: "Subtítulo Card de Reservas", name: "reservasSubtitulo", widget: "text" }
+          - { label: "Horário Padrão", name: "horarioPadrao", widget: "string" }
+          - { label: "Texto do Botão Enviar Reserva", name: "reservasCta", widget: "string" }
+
+      - name: "delivery"
+        label: "Seção Delivery"
+        file: "src/data/site/delivery.json"
+        fields:
+          - { label: "Título da Seção", name: "titulo", widget: "string" }
+          - { label: "Subtítulo", name: "subtitulo", widget: "text" }
+          - label: "Parceiros de Delivery"
+            name: "parceiros"
+            widget: "list"
+            fields:
+              - { label: "Nome do Parceiro", name: "nome", widget: "string" }
+              - { label: "Link do Parceiro", name: "url", widget: "string" }
+              - { label: "Texto do Link", name: "ctaLabel", widget: "string" }
