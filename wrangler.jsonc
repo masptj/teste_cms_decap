@@ -1,6 +1,6 @@
 {
   "$schema": "node_modules/wrangler/config-schema.json",
-  "name": "suzaku-pinheiros-cms",
+  "name": "teste-cms-decap",
   "main": "./dist/_worker.js/index.js",
   "compatibility_date": "2026-12-17",
   "compatibility_flags": ["nodejs_compat"],
