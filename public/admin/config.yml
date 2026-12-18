@@ -11,8 +11,9 @@ local_backend: true
 
 backend:
   name: github
-  repo: seu-usuario/suzaku-pinheiros-cms
+  repo: masptj/teste_cms_decap
   branch: main
+  base_url: https://teste-cms-decap.masptj.workers.dev
   auth_endpoint: /api/auth
 
 locale: "pt"
